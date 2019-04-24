@@ -41,4 +41,8 @@ PHOTOS TABLE
 | updated_at  | datetime  | not null                       |
 
 BUSINESS PAGE TABLE
-
+| Column name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| author_id   | integer   | not null, indexed, foreign_key |
+| photo_id    | integer   | not null, foreign_key          |
