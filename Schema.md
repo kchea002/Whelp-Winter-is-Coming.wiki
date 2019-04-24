@@ -62,6 +62,13 @@ BUSINESSES PAGE TABLE
 | id          | integer   | not null, primary key |
 | location_id | string    | not null              |
 | photo_id    | integer   | not null, foreign_key |
-| 
 
 photo_id references photos
+location_id references locations(cities) 
+
+LOCATION TABLE
+| Column name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+
+
