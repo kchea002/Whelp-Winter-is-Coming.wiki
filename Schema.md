@@ -1,4 +1,4 @@
-Users table
+USERS TABLE
 
 | Column name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
@@ -16,7 +16,7 @@ Index on session_token, unique: true
 
 Index on email, unique: true
 
-Reviews table
+REVIEWS TABLE
 
 | Column name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
@@ -27,3 +27,15 @@ Reviews table
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+FOLLOWERS JOIN TABLE
+
+PHOTOS TABLE
+
+| Column name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| author_id   | integer   | not null, indexed, foreign_key |
+| photo       | image     | not null                       |
+| business_id | integer   | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
