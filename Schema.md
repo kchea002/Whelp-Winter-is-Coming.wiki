@@ -15,3 +15,15 @@ Index on username, unique: true
 Index on session_token, unique: true
 
 Index on email, unique: true
+
+Reviews table
+
+| Column name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| author_id   | integer   | not null, indexed, foreign_key |
+| body        | string    | not null, indexed, unique      |
+| rating      | integer   | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
