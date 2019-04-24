@@ -27,12 +27,18 @@ REVIEWS TABLE
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+author_id references users
+
 FOLLOWERS JOIN TABLE
 
 | Column name | Data Type | Details                         |
 |-------------|-----------|---------------------------------|
 | follower_id | integer   | not null, foreign_key, indexed  |
 | followed_id | integer   | not null, foreign_key, indexed  |
+
+follewer_id references users
+
+followed_id references users
 
 PHOTOS TABLE
 
@@ -45,10 +51,16 @@ PHOTOS TABLE
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-BUSINESS PAGE TABLE
+author_id references users
+
+business_id references businesses
+
+BUSINESSES PAGE TABLE
 
 | Column name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | location    | string    | not null              |
 | photo_id    | integer   | not null, foreign_key |
+
+photo_id references photos
