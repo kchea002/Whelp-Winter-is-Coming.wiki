@@ -29,6 +29,11 @@ REVIEWS TABLE
 
 FOLLOWERS JOIN TABLE
 
+| Column name | Data Type | Details                         |
+|-------------|-----------|---------------------------------|
+| follower_id | integer   | not null, foreign_key, indexed  |
+| followed_id | integer   | not null, foreign_key, indexed  |
+
 PHOTOS TABLE
 
 | Column name | Data Type | Details                        |
