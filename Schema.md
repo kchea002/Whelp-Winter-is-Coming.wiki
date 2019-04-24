@@ -11,5 +11,7 @@ Users table
 | updated_at      | datetime  | not null                  |
 
 Index on username, unique: true
+
 Index on session_token, unique: true
+
 Index on email, unique: true
