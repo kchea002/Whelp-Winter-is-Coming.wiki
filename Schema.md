@@ -64,6 +64,7 @@ BUSINESSES PAGE TABLE
 | photo_id    | integer   | not null, foreign_key |
 
 photo_id references photos
+
 location_id references locations(cities) 
 
 LOCATION TABLE
