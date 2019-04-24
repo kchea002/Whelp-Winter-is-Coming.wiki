@@ -36,7 +36,7 @@ FOLLOWERS JOIN TABLE
 | follower_id | integer   | not null, foreign_key, indexed  |
 | followed_id | integer   | not null, foreign_key, indexed  |
 
-follewer_id references users
+follower_id references users
 
 followed_id references users
 
