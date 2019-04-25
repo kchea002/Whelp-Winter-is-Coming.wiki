@@ -59,7 +59,7 @@ BUSINESSES PAGE TABLE
 | Column name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| location_id | string    | not null, foreign_key |
+| location_id | integer    | not null, foreign_key |
 | photo_id    | integer   | not null, foreign_key |
 
 photo_id references photos
