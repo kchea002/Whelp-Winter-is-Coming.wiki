@@ -25,7 +25,6 @@ REVIEWS TABLE
 | body        | string    | not null, indexed, unique      |
 | rating      | integer   | not null                       |
 | created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
 
 author_id references users
 
