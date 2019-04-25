@@ -60,10 +60,7 @@ BUSINESSES PAGE TABLE
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | location_id | integer   | not null, foreign_key |
-| photo_id    | integer   | not null, foreign_key |
 | name        | string    | not null              |
-
-photo_id references photos
 
 location_id references locations(cities) 
 
