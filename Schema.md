@@ -71,5 +71,6 @@ LOCATION TABLE
 | Column name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
+| name        | string    | not null              |
 
 
