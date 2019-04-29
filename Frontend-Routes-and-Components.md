@@ -11,7 +11,7 @@
 
 # Frontend Routes
 
-* / (not logged in)
+* / 
   * splash
 * /login
   * SessionForm component - Form for log in
