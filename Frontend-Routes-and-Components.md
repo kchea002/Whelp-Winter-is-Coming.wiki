@@ -14,19 +14,19 @@
 * / (not logged in)
   * splash
 * /login
- * SessionForm component - Form for log in
+  * SessionForm component - Form for log in
 * /signup 
- * SessionForm component - Form for signing up
+  * SessionForm component - Form for signing up
 * /users/:userId
- * UserShow component - shows user's profile
+  * UserShow component - shows user's profile
 * /reviews/new
- * ReviewForm component - create a new review
+  * ReviewForm component - create a new review
 * /reviews/:reviewId
- * ReviewForm component - shows a specific review 
+  * ReviewForm component - shows a specific review 
 * /reviews/:reviewId/edit
- * ReviewForm component - edits a review
+  * ReviewForm component - edits a review
 * /businesses 
- * BusinessIndex component - shows all businesses
+  * BusinessIndex component - shows all businesses
 * /businesses/:businessId
- * BusinessIndex component - shows a specific business
+  * BusinessIndex component - shows a specific business
 
