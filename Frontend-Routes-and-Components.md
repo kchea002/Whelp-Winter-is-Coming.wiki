@@ -10,8 +10,9 @@
  * Footer
 
 # Frontend Routes
+
 * / (not logged in)
- * splash
+  * splash
 * /login
  * SessionForm component - Form for log in
 * /signup 
