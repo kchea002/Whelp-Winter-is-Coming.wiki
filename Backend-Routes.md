@@ -22,9 +22,9 @@
 * DELETE api/reviews/:id - removes a review
 
 ## photos
-* POST api/photos - adds a review
-* PATCH api/photos/:id - edits a review
-* DELETE api/photos/:id - removes a review
+* POST api/photos - adds a photo
+* PATCH api/photos/:id - edits a photo
+* DELETE api/photos/:id - removes a photo
 
 
 
