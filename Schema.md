@@ -1,6 +1,4 @@
 
-```js
-
 USERS TABLE
 
 | Column name     | Data Type | Details                  |
