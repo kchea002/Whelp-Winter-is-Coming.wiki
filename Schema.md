@@ -59,3 +59,13 @@ location_id references locations(cities)
 | name        | string    | not null              |
 
 
+
+`PHOTOS TABLE`
+
+| Column name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| description | string    | not null              |
+| user_id .   | integer   | optional              |
+
+
