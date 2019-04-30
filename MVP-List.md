@@ -1,4 +1,7 @@
- ## 1. Hosting on Heroku (1 day: 4/30/19)
+Welp: Winter is Coming, is a clone of Yelp with a Game of Thrones theme. This website allows users to create and edit reviews for different businesses in Westeros while uploading pictures. 
+
+
+## 1. Hosting on Heroku (1 day: 4/30/19)
 
 
 ## 2. Account sign up, login, and guest demo login (2 days: 5/1/19 - 5/2/19)
