@@ -21,6 +21,8 @@
 * PATCH api/reviews/:id - edits a review
 * DELETE api/reviews/:id - removes a review
 
+# BONUS
+
 ## photos
 * POST api/photos - adds a photo
 * PATCH api/photos/:id - edits a photo
