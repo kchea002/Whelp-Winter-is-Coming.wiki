@@ -1,5 +1,5 @@
 `USERS TABLE`
-``````
+```
 | Column name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
