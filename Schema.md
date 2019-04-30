@@ -1,5 +1,5 @@
 
-USERS TABLE
+`USERS TABLE`
 
 | Column name     | Data Type | Details                  |
 |-----------------|-----------|---------------------------|
@@ -17,7 +17,7 @@ Index on session_token, unique: true
 
 Index on email, unique: true
 
-REVIEWS TABLE
+`REVIEWS TABLE`
 
 | Column name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
@@ -29,7 +29,7 @@ REVIEWS TABLE
 
 author_id references users
 
-FOLLOWERS JOIN TABLE
+`FOLLOWERS JOIN TABLE`
 
 | Column name | Data Type | Details                         |
 |-------------|-----------|---------------------------------|
@@ -41,7 +41,7 @@ follower_id references users
 followed_id references users
 
 
-BUSINESSES PAGE TABLE
+`BUSINESSES PAGE TABLE`
 
 | Column name | Data Type | Details               |
 |-------------|-----------|-----------------------|
@@ -51,7 +51,7 @@ BUSINESSES PAGE TABLE
 
 location_id references locations(cities) 
 
-LOCATION TABLE
+`LOCATION TABLE`
 
 | Column name | Data Type | Details               |
 |-------------|-----------|-----------------------|
