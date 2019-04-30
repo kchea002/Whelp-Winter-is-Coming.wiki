@@ -1,5 +1,4 @@
-Welp: Winter is Coming, is a clone of Yelp with a Game of Thrones theme. This website allows users to create and edit reviews for different businesses in Westeros while uploading pictures. 
-
+Welp: Winter Is Coming, is a clone of the website Yelp with a Game of Thrones theme. Users are able to write reviews for the various businesses as well as upload photos. 
 
 ## 1. Hosting on Heroku (1 day: 4/30/19)
 
