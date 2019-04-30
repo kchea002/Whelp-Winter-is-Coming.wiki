@@ -42,20 +42,6 @@ follower_id references users
 
 followed_id references users
 
-PHOTOS TABLE
-
-| Column name | Data Type | Details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| author_id   | integer   | not null, indexed, foreign_key |
-| photo_url   | string    | not null                       |
-| business_id | integer   | not null                       |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
-
-author_id references users
-
-business_id references businesses
 
 BUSINESSES PAGE TABLE
 
