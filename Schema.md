@@ -1,6 +1,9 @@
-`USERS TABLE`
-```
-| Column name     | Data Type | Details                   |
+
+```js
+
+USERS TABLE
+
+| Column name     | Data Type | Details                  |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | username        | string    | not null, indexed, unique |
