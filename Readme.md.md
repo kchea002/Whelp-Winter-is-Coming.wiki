@@ -1,7 +1,7 @@
 
 # Whelp: Game of Thrones
 ***
-
+![hey](https://github.com/kchea002/Whelp-Winter-is-Coming/blob/master/app/assets/images/readme_images/Whelp%20Header.png)
 
 [Live Demo](https://whelp-game-of-thrones.herokuapp.com)
 
